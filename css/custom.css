@@ -22,3 +22,10 @@
 	height:1.25rem;
 	width:auto;
 }
+
+/* Steam: solid Steam navy instead of LittleLink's gradient,
+   to match the other solid-color buttons */
+.button-steam-alt {
+	background-image:none;
+	--button-background:#1B2838;
+}
