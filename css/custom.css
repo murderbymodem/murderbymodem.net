@@ -4,3 +4,16 @@
 .button-stack .button {
 	--button-border:1px solid #FFFFFF;
 }
+
+/* AniList: copied from LittleLink Extended (MIT),
+   https://github.com/sethcottle/littlelink-extended */
+.button-anilist {
+	--button-text:#FFFFFF;
+	--button-background:#2B2D42;
+}
+
+/* MyDramaList: custom button (not in LittleLink or LittleLink Extended) */
+.button-mydramalist {
+	--button-text:#FFFFFF;
+	--button-background:#1675B6;
+}
