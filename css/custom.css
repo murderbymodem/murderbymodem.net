@@ -29,3 +29,8 @@
 	background-image:none;
 	--button-background:#1B2838;
 }
+
+/* Smaller footer text (Privacy Policy / LittleLink credit): 10px ≈ 7.5pt */
+footer {
+	font-size:0.625rem;
+}
