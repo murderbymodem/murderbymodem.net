@@ -12,8 +12,13 @@
 	--button-background:#2B2D42;
 }
 
-/* MyDramaList: custom button (not in LittleLink or LittleLink Extended) */
+/* MyDramaList: custom button (not in LittleLink or LittleLink Extended).
+   Uses MyDramaList's white wordmark in place of an icon + text label. */
 .button-mydramalist {
 	--button-text:#FFFFFF;
-	--button-background:#1675B6;
+	--button-background:#0163A0;
+}
+.button .wordmark {
+	height:1.25rem;
+	width:auto;
 }
