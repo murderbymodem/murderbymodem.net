@@ -6,7 +6,7 @@
 
 **[murderbymodem.net](https://murderbymodem.net)**
 
-[GitHub](https://github.com/murderbymodem) · [Twitch](https://www.twitch.tv/murderbymodem) · [YouTube](https://www.youtube.com/@murderbymodem) · [Steam](https://steamcommunity.com/id/murderbymodem/) · [X](https://x.com/murderbymodem)
+[Steam](https://steamcommunity.com/id/murderbymodem/) · [Discord](https://discord.com/users/101162643498242048) · [X](https://x.com/murderbymodem) · [GitHub](https://github.com/murderbymodem) · [Twitch](https://www.twitch.tv/murderbymodem) · [YouTube](https://www.youtube.com/@murderbymodem)
 
 </div>
 

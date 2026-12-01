@@ -1,0 +1,6 @@
+/* murderbymodem.net overrides — loaded after brands.css.
+   Give every button the same 1px white outline so they look consistent
+   on the dark background (some brand styles have one, some don't). */
+.button-stack .button {
+	--button-border:1px solid #FFFFFF;
+}
